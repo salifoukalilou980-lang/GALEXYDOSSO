@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>SERVICE LOCATION PRO</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+    font-family: "Segoe UI", Arial, sans-serif;
+    background:#0c0f1a;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+canvas{
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:-1;
+}
+
+/* HERO */
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    padding:60px;
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.8)),
+    url("22.JPG");
+    background-size:cover;
+    background-position:center;
+}
+
+.hero-content{
+    max-width:600px;
+}
+
+.hero h1{
+    font-size:48px;
+    line-height:1.2;
+    color:#4fc3f7;
+}
+
+.hero p{
+    margin:20px 0;
+    font-size:18px;
+    color:#ddd;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 28px;
+    background:#4fc3f7;
+    color:#000;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* SECTIONS */
+section{
+    max-width:1200px;
+    margin:80px auto;
+    padding:0 20px;
+}
+
+h2{
+    text-align:center;
+    font-size:36px;
+    margin-bottom:40px;
+    color:#4fc3f7;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:#13172b;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card div{
+    padding:25px;
+}
+
+/* ABOUT */
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.about img{
+    width:100%;
+    border-radius:20px;
+}
+
+/* CTA */
+.cta{
+    background:linear-gradient(135deg,#4fc3f7,#1a73e8);
+    padding:60px 20px;
+    text-align:center;
+    border-radius:30px;
+}
+
+.cta h2{color:#000}
+.cta p{color:#000;margin:20px 0;font-size:18px}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:30px;
+    color:#aaa;
+    font-size:14px;
+}
+
+@media(max-width:900px){
+    .hero{padding:30px}
+    .hero h1{font-size:36px}
+    .about{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="bg"></canvas>
+
+<!-- HERO -->
+<div class="hero">
+    <div class="hero-content">
+        <h1 style="color:red;">SERVICE LOCATION PRO</h1>
+        <p><b>
+            Votre partenaire pour trouver ou louer une maison à Dosso,
+            même si vous êtes totalement inconnu dans le secteur.
+        </b></p>
+        <a href="https://maps.google.com/" class="btn">Découvrir nos maisons</a>
+    </div>
+</div>
+
+<!-- POURQUOI -->
+<section>
+    <h2>Pourquoi Service Location Pro ?</h2>
+    <div class="grid">
+
+        <div class="card">
+            <img src="8.jpg">
+            <div>
+                <h3>Recherche Personnalisée</h3>
+                <p>Trouver des maisons selon le budget et le quartier.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="5.jpg">
+            <div>
+                <h3>Visite Virtuelle ou Physique</h3>
+                <p>Visitez avant de prendre votre décision.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="4.jpg">
+            <div>
+                <h3>Accompagnement Complet</h3>
+                <p>Contrats, conseils et négociation.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="9.jpg">
+            <div>
+                <h3>Paiement si Satisfait</h3>
+                <p>Vous payez seulement si vous êtes satisfait.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="16.jpg">
+            <div>
+                <h3>Sécurité Garantie</h3>
+                <p>Maisons vérifiées et fiables.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="19.jpg">
+            <div>
+                <h3>Gain de Temps</h3>
+                <p>Nous faisons la recherche pour vous.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- MAISONS -->
+<section>
+    <h2>Nos Maisons sont de Grand Luxe</h2>
+    <div class="grid">
+
+        <div class="card">
+            <img src="3.jpg">
+            <div>
+                <p>Maisons modernes avec finitions haut de gamme.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="2.jpg">
+            <div>
+                <p>Confort et élégance assurés.</p>
+            </div>
+        </div>
+
+        <!-- 🔹 BLOC AJOUTÉ 1 -->
+        <div class="card">
+            <img src="8.jpg">
+            <div>
+                <p>Villas spacieuses avec salon moderne.</p>
+            </div>
+        </div>
+
+        <!-- 🔹 BLOC AJOUTÉ 2 -->
+        <div class="card">
+            <img src="10.jpg">
+            <div>
+                <p>Maisons sécurisées avec clôture.</p>
+            </div>
+        </div>
+
+        <!-- 🔹 BLOC AJOUTÉ 3 -->
+        <div class="card">
+            <img src="13.jpg">
+            <div>
+                <p>Intérieurs luxueux et lumineux.</p>
+            </div>
+        </div>
+
+        <!-- 🔹 BLOC AJOUTÉ 4 -->
+        <div class="card">
+            <img src="15.jpg">
+            <div>
+                <p>Logements prêts à habiter.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- FONDATEUR -->
+<section>
+    <h2>Le Fondateur</h2>
+    <div class="about">
+        <div>
+            <h3>Dr Almoustapha Manomi</h3>
+            <p>
+                Promoteur de solutions immobilières modernes,
+                il facilite l’accès au logement au Niger.
+            </p>
+            <p>
+                Une vision basée sur la confiance et la qualité.
+            </p>
+        </div>
+        <img src="1.jpg">
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+    <h2>FAITES VOTRE RÉSERVATION DÈS AUJOURD’HUI</h2>
+    <p>Trouvez votre maison idéale sans stress.</p>
+    <a href="#" class="btn">Réserver maintenant</a>
+</section>
+
+<footer>
+    © 2026 GALEXY DOSSO – TOUS DROITS RÉSERVÉS
+</footer>
+
+<script>
+const c=document.getElementById("bg");
+const x=c.getContext("2d");
+c.width=innerWidth;c.height=innerHeight;
+let p=[];
+for(let i=0;i<80;i++){
+p.push({x:Math.random()*c.width,y:Math.random()*c.height,vx:0.3,vy:0.3});
+}
+function a(){
+x.clearRect(0,0,c.width,c.height);
+x.fillStyle="rgba(79,195,247,0.6)";
+p.forEach(e=>{
+x.beginPath();x.arc(e.x,e.y,2,0,Math.PI*2);x.fill();
+e.x+=e.vx;e.y+=e.vy;
+if(e.x>c.width||e.x<0)e.vx*=-1;
+if(e.y>c.height||e.y<0)e.vy*=-1;
+});
+requestAnimationFrame(a);
+}
+a();
+</script>
+
+</body>
+</html>
